@@ -15,7 +15,7 @@ const licenses = [
   .join('\n')
 const js = read('island.js').replace(/<\/script/gi, '<\\/script')
 const hash = createHash('sha256').update(js).digest('base64')
-const css = read('island.css').replace(
+const css = read('island.css').replaceAll('.webp)', '.png)').replace(
   /url\(['"]?(assets\/\w+.png)['"]?\)/g,
   (_, img) =>
     'url(data:image/png;base64,' +

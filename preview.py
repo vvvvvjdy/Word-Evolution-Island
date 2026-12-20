@@ -6,7 +6,7 @@ import webbrowser, sys, os
 os.chdir(Path(__file__).resolve().parent)
 class Web(SimpleHTTPRequestHandler):
     def send_head(self):
-        if urlsplit(self.path).path not in ('/','/index.html','/island.js','/island.css',*('/'+p.as_posix() for p in Path('assets').glob('*.png'))):
+        if urlsplit(self.path).path not in ('/','/index.html','/island.js','/island.css',*('/'+p.as_posix() for ext in ('*.png', '*.webp') for p in Path('assets').glob(ext))):
             return self.send_error(404)
         return super().send_head()
     def end_headers(self):

@@ -31,7 +31,15 @@ const faces = fonts.map(([family, weight, file]) => {
     ');}'
   )
 })
+// Use full-resolution WebP assets for the website. The offline builder uses the PNG masters.
+const theme = fs.readFileSync('src/theme.css', 'utf8').replace(
+  /assets\/(\w+)\.png/g,
+  (original, name) => {
+    const web = 'assets/' + name + '.webp'
+    return fs.existsSync(web) ? web : original
+  },
+)
 fs.writeFileSync(
   'island.css',
-  faces.join('\n') + '\n' + fs.readFileSync('src/theme.css', 'utf8'),
+  faces.join('\n') + '\n' + theme,
 )

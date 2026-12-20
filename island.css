@@ -117,7 +117,7 @@ small {
 }
 .mapArt,
 .study:before {
-  background: url(assets/island.png) center center/100% 100% no-repeat;
+  background: url(assets/island.webp) center center/100% 100% no-repeat;
 }
 .mapArt:after {
   content: '';
@@ -383,7 +383,7 @@ footer {
 .postcard,
 .stamp,
 .hero {
-  background-image: url(assets/scenes.png);
+  background-image: url(assets/scenes.webp);
   background-size: auto 300%;
 }
 .s0 {
@@ -865,7 +865,7 @@ summary {
   margin: 6px 0;
 }
 .face {
-  background-image: url(assets/people.png);
+  background-image: url(assets/people.webp);
   background-size: 300% 200%;
   border-radius: 50%;
   width: 80px;
@@ -975,7 +975,7 @@ summary {
 }
 @media (max-aspect-ratio: 1/1) {
   .mapArt {
-    background-image: url(assets/portrait.png);
+    background-image: url(assets/portrait.webp);
   }
   .p0 {
     left: 23%;
@@ -1234,7 +1234,7 @@ summary {
   margin-bottom: 8px;
 }
 .invention {
-  background: url(assets/inventions.png) no-repeat;
+  background: url(assets/inventions.webp) no-repeat;
   background-size: 300% 100%;
   width: 174px;
   height: 174px;
@@ -1869,7 +1869,7 @@ dialog:has(.treeDetail) {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background-image: url(assets/scenes.png);
+  background-image: url(assets/scenes.webp);
   background-size: auto 300%;
   height: 145px;
   border-radius: 14px;
