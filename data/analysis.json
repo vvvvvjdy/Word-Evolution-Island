@@ -1,0 +1,677 @@
+[
+  {
+    "example_id": "B0",
+    "word": "Bridge",
+    "sense_id": 0,
+    "sentence": "Most bridges consist of a flat deck, supported by beams, arches, or cables.",
+    "source_type": "authentic",
+    "source_title": "Bridge",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392408060",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "deck",
+    "hits": 1,
+    "neighbors": {
+      "most": 1,
+      "consist": 1,
+      "of": 1,
+      "a": 1
+    }
+  },
+  {
+    "example_id": "B1",
+    "word": "Bridge",
+    "sense_id": 0,
+    "sentence": "The purpose of any bridge is to traverse an obstacle.",
+    "source_type": "authentic",
+    "source_title": "Bridge",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392408060",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "obstacle",
+    "hits": 1,
+    "neighbors": {
+      "purpose": 1,
+      "of": 1,
+      "any": 1,
+      "is": 1,
+      "to": 1,
+      "traverse": 1
+    }
+  },
+  {
+    "example_id": "B2",
+    "word": "Bridge",
+    "sense_id": 0,
+    "sentence": "The Romans and ancient Chinese built major arch bridges of timber, stone, and brick.",
+    "source_type": "authentic",
+    "source_title": "Bridge",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392408060",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "timber",
+    "hits": 1,
+    "neighbors": {
+      "built": 1,
+      "major": 1,
+      "arch": 1,
+      "of": 1,
+      "timber": 1,
+      "stone": 1
+    }
+  },
+  {
+    "example_id": "B10",
+    "word": "Bridge",
+    "sense_id": 1,
+    "sentence": "This principle is also used in pivot machine translation, where a natural language is used as a \"bridge\" between two more distant languages.",
+    "source_type": "authentic",
+    "source_title": "Interlingual machine translation",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1389081714",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "languages",
+    "hits": 1,
+    "neighbors": {
+      "used": 1,
+      "as": 1,
+      "a": 1,
+      "between": 1,
+      "two": 1,
+      "more": 1
+    }
+  },
+  {
+    "example_id": "B11",
+    "word": "Bridge",
+    "sense_id": 1,
+    "sentence": "While acknowledging that more bridges must be built between basic neuroscience and education…",
+    "source_type": "authentic",
+    "source_title": "Educational neuroscience",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392074043",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "education",
+    "hits": 1,
+    "neighbors": {
+      "acknowledging": 1,
+      "that": 1,
+      "more": 1,
+      "must": 1,
+      "be": 1,
+      "built": 1
+    }
+  },
+  {
+    "example_id": "B20",
+    "word": "Bridge",
+    "sense_id": 2,
+    "sentence": "A major goal of educational neuroscience is to bridge the gap between the two fields through a direct dialogue between researchers and educators…",
+    "source_type": "authentic",
+    "source_title": "Educational neuroscience",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392074043",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "dialogue",
+    "hits": 1,
+    "neighbors": {
+      "neuroscience": 1,
+      "is": 1,
+      "to": 1,
+      "the": 1,
+      "gap": 1,
+      "between": 1
+    }
+  },
+  {
+    "example_id": "B21",
+    "word": "Bridge",
+    "sense_id": 2,
+    "sentence": "Information professionals have the ability to help bridge the gap by providing reference and information services…",
+    "source_type": "authentic",
+    "source_title": "Digital divide",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391469694",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "services",
+    "hits": 1,
+    "neighbors": {
+      "ability": 1,
+      "to": 1,
+      "help": 1,
+      "the": 1,
+      "gap": 1,
+      "by": 1
+    }
+  },
+  {
+    "example_id": "B22",
+    "word": "Bridge",
+    "sense_id": 2,
+    "sentence": "During a meeting with the United Nations, a Bangladesh representative expressed his concern that poor and undeveloped countries would be left behind due to a lack of funds to bridge the digital gap.",
+    "source_type": "authentic",
+    "source_title": "Digital divide",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391469694",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "gap",
+    "hits": 1,
+    "neighbors": {
+      "of": 1,
+      "funds": 1,
+      "to": 1,
+      "the": 1,
+      "digital": 1,
+      "gap": 1
+    }
+  },
+  {
+    "example_id": "BT0",
+    "word": "Bridge",
+    "sentence": "The bridge connects the two islands.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "the": 2,
+      "connects": 1,
+      "two": 1
+    }
+  },
+  {
+    "example_id": "BT1",
+    "word": "Bridge",
+    "sentence": "Their exchange program built a bridge between the communities.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "program": 1,
+      "built": 1,
+      "a": 1,
+      "between": 1,
+      "the": 1,
+      "communities": 1
+    }
+  },
+  {
+    "example_id": "BT2",
+    "word": "Bridge",
+    "sentence": "We need a stronger bridge before the storm arrives.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "need": 1,
+      "a": 1,
+      "stronger": 1,
+      "before": 1,
+      "the": 1,
+      "storm": 1
+    }
+  },
+  {
+    "example_id": "BT3",
+    "word": "Bridge",
+    "sentence": "The exchange program can build a bridge between our communities.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "can": 1,
+      "build": 1,
+      "a": 1,
+      "between": 1,
+      "our": 1,
+      "communities": 1
+    }
+  },
+  {
+    "example_id": "F0",
+    "word": "Footprint",
+    "sense_id": 0,
+    "sentence": "Footprints are the impressions or images left behind by a person walking or running.",
+    "source_type": "authentic",
+    "source_title": "Footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382360588",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "walking",
+    "hits": 1,
+    "neighbors": {
+      "are": 1,
+      "the": 1,
+      "impressions": 1
+    }
+  },
+  {
+    "example_id": "F1",
+    "word": "Footprint",
+    "sense_id": 0,
+    "sentence": "Footprints have been preserved as fossils and provide evidence of prehistoric life.",
+    "source_type": "authentic",
+    "source_title": "Footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382360588",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "fossils",
+    "hits": 1,
+    "neighbors": {
+      "have": 1,
+      "been": 1,
+      "preserved": 1
+    }
+  },
+  {
+    "example_id": "F2",
+    "word": "Footprint",
+    "sense_id": 0,
+    "sentence": "Footprints or shoeprints can also allow the detective to find approximate heights.",
+    "source_type": "authentic",
+    "source_title": "Footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1382360588",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "shoeprints",
+    "hits": 1,
+    "neighbors": {
+      "or": 1,
+      "shoeprints": 1,
+      "can": 1
+    }
+  },
+  {
+    "example_id": "F10",
+    "word": "Footprint",
+    "sense_id": 1,
+    "sentence": "An organization's carbon footprint includes the direct and indirect emissions it causes.",
+    "source_type": "authentic",
+    "source_title": "Carbon footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392297419",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "emissions",
+    "hits": 1,
+    "neighbors": {
+      "an": 1,
+      "organization's": 1,
+      "carbon": 1,
+      "includes": 1,
+      "the": 1,
+      "direct": 1
+    }
+  },
+  {
+    "example_id": "F11",
+    "word": "Footprint",
+    "sense_id": 1,
+    "sentence": "Plant-based foods tend to have a lower carbon footprint than meat and dairy.",
+    "source_type": "authentic",
+    "source_title": "Carbon footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1392297419",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "foods",
+    "hits": 1,
+    "neighbors": {
+      "a": 1,
+      "lower": 1,
+      "carbon": 1,
+      "than": 1,
+      "meat": 1,
+      "and": 1
+    }
+  },
+  {
+    "example_id": "F20",
+    "word": "Footprint",
+    "sense_id": 2,
+    "sentence": "Passive digital footprints are a data trail that an individual involuntarily leaves online.",
+    "source_type": "authentic",
+    "source_title": "Digital footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388340533",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "online",
+    "hits": 1,
+    "neighbors": {
+      "passive": 1,
+      "digital": 1,
+      "are": 1,
+      "a": 1,
+      "data": 1
+    }
+  },
+  {
+    "example_id": "F21",
+    "word": "Footprint",
+    "sense_id": 2,
+    "sentence": "Digital footprints can have consequences for privacy, advertising, employment, and reputation.",
+    "source_type": "authentic",
+    "source_title": "Digital footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388340533",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "privacy",
+    "hits": 1,
+    "neighbors": {
+      "digital": 1,
+      "can": 1,
+      "have": 1,
+      "consequences": 1
+    }
+  },
+  {
+    "example_id": "F22",
+    "word": "Footprint",
+    "sense_id": 2,
+    "sentence": "Users intentionally create active footprints to share information on websites or social media.",
+    "source_type": "authentic",
+    "source_title": "Digital footprint",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1388340533",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "websites",
+    "hits": 1,
+    "neighbors": {
+      "intentionally": 1,
+      "create": 1,
+      "active": 1,
+      "to": 1,
+      "share": 1,
+      "information": 1
+    }
+  },
+  {
+    "example_id": "FT0",
+    "word": "Footprint",
+    "sentence": "We followed the footprints in the snow.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "the": 2,
+      "we": 1,
+      "followed": 1,
+      "in": 1,
+      "snow": 1
+    }
+  },
+  {
+    "example_id": "FT1",
+    "word": "Footprint",
+    "sentence": "Cycling can reduce your carbon footprint.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "reduce": 1,
+      "your": 1,
+      "carbon": 1
+    }
+  },
+  {
+    "example_id": "FT2",
+    "word": "Footprint",
+    "sentence": "We need to reduce the island’s carbon footprint.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "the": 1,
+      "island’s": 1,
+      "carbon": 1
+    }
+  },
+  {
+    "example_id": "FT3",
+    "word": "Footprint",
+    "sentence": "Visitors should be aware of their digital footprint.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "of": 1,
+      "their": 1,
+      "digital": 1
+    }
+  },
+  {
+    "example_id": "C0",
+    "word": "Cloud",
+    "sense_id": 0,
+    "sentence": "Low clouds are found from near the surface up to 2,000 m (6,500 ft).",
+    "source_type": "authentic",
+    "source_title": "Cloud",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390411956",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "surface",
+    "hits": 1,
+    "neighbors": {
+      "low": 1,
+      "are": 1,
+      "found": 1,
+      "from": 1
+    }
+  },
+  {
+    "example_id": "C1",
+    "word": "Cloud",
+    "sense_id": 0,
+    "sentence": "Tropospheric clouds can have a direct effect on climate change on Earth.",
+    "source_type": "authentic",
+    "source_title": "Cloud",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390411956",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "climate",
+    "hits": 1,
+    "neighbors": {
+      "tropospheric": 1,
+      "can": 1,
+      "have": 1,
+      "a": 1
+    }
+  },
+  {
+    "example_id": "C2",
+    "word": "Cloud",
+    "sense_id": 0,
+    "sentence": "Cloud cover has been seen on most other planets in the Solar System.",
+    "source_type": "authentic",
+    "source_title": "Cloud",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390411956",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "planets",
+    "hits": 1,
+    "neighbors": {
+      "cover": 1,
+      "has": 1,
+      "been": 1
+    }
+  },
+  {
+    "example_id": "C3",
+    "word": "Cloud",
+    "sense_id": 0,
+    "sentence": "Low-level clouds do not have any altitude-related prefixes.",
+    "source_type": "authentic",
+    "source_title": "Cloud",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390411956",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "altitude",
+    "hits": 1,
+    "neighbors": {
+      "low": 1,
+      "level": 1,
+      "do": 1,
+      "not": 1,
+      "have": 1
+    }
+  },
+  {
+    "example_id": "C10",
+    "word": "Cloud",
+    "sense_id": 1,
+    "sentence": "One option is to use a private cloud instead of a public cloud.",
+    "source_type": "authentic",
+    "source_title": "Cloud storage",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391674507",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "private",
+    "hits": 2,
+    "neighbors": {
+      "a": 3,
+      "of": 2,
+      "use": 1,
+      "private": 1,
+      "instead": 1,
+      "public": 1
+    }
+  },
+  {
+    "example_id": "C11",
+    "word": "Cloud",
+    "sense_id": 1,
+    "sentence": "The main enabling technology for cloud computing is virtualization.",
+    "source_type": "authentic",
+    "source_title": "Cloud computing",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390920739",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "virtualization",
+    "hits": 1,
+    "neighbors": {
+      "enabling": 1,
+      "technology": 1,
+      "for": 1,
+      "computing": 1,
+      "is": 1,
+      "virtualization": 1
+    }
+  },
+  {
+    "example_id": "C12",
+    "word": "Cloud",
+    "sense_id": 1,
+    "sentence": "Another challenge of cloud computing is reduced visibility and control.",
+    "source_type": "authentic",
+    "source_title": "Cloud computing",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1390920739",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "computing",
+    "hits": 1,
+    "neighbors": {
+      "another": 1,
+      "challenge": 1,
+      "of": 1,
+      "computing": 1,
+      "is": 1,
+      "reduced": 1
+    }
+  },
+  {
+    "example_id": "C13",
+    "word": "Cloud",
+    "sense_id": 1,
+    "sentence": "Because the cloud holds data from many different users and organizations, hackers see it as a very valuable target.",
+    "source_type": "authentic",
+    "source_title": "Cloud storage",
+    "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391674507",
+    "license": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-20",
+    "review_status": "source_checked",
+    "clue": "data",
+    "hits": 1,
+    "neighbors": {
+      "because": 1,
+      "the": 1,
+      "holds": 1,
+      "data": 1,
+      "from": 1
+    }
+  },
+  {
+    "example_id": "CT0",
+    "word": "Cloud",
+    "sentence": "A dark cloud covered the harbor.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "a": 1,
+      "dark": 1,
+      "covered": 1,
+      "the": 1,
+      "harbor": 1
+    }
+  },
+  {
+    "example_id": "CT1",
+    "word": "Cloud",
+    "sentence": "I backed up the photos to the cloud.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "photos": 1,
+      "to": 1,
+      "the": 1
+    }
+  },
+  {
+    "example_id": "CT2",
+    "word": "Cloud",
+    "sentence": "Dark clouds are moving toward the harbor.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "dark": 1,
+      "are": 1,
+      "moving": 1,
+      "toward": 1
+    }
+  },
+  {
+    "example_id": "CT3",
+    "word": "Cloud",
+    "sentence": "The files are backed up in the cloud.",
+    "source_type": "authored",
+    "source_title": "4.0 教学脚本",
+    "hits": 1,
+    "neighbors": {
+      "up": 1,
+      "in": 1,
+      "the": 1
+    }
+  }
+]

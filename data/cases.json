@@ -1,0 +1,280 @@
+[
+  {
+    "word": "Bridge",
+    "title": "两座岛的连接",
+    "place": "双岛石桥",
+    "forms": ["bridge", "bridges", "bridged", "bridging"],
+    "baseline": [
+      "The bridge connects the two islands.",
+      "Their exchange program built a bridge between the communities."
+    ],
+    "choices": ["缓解压力", "跨越水面的建筑", "让群体产生联系"],
+    "keys": [1, 2],
+    "senses": [
+      ["实体桥梁", "n. a physical crossing", "a stone bridge"],
+      ["抽象联结", "n. a connection", "a bridge between cultures"],
+      ["弥合差距", "v. to close a gap", "bridge the gap"]
+    ],
+    "link": "连接原本分离的两端",
+    "guide": "实体桥让人通行，交流项目让群体靠近。作动词时，bridge 表示弥合某种差距。",
+    "mission": "风暴将至，两座岛的学生也在筹备交流活动。请帮忙处理两封来信。",
+    "tasks": [
+      {
+        "name": "Oliver",
+        "job": "工程师",
+        "say": "We need a stronger bridge before the storm arrives.",
+        "actions": ["建社交论坛", "加固石桥", "取消讲座"],
+        "key": 1,
+        "effects": [
+          "论坛开通了，但风暴中的石桥依然不安全。",
+          "桥墩已加固，石桥恢复通行。",
+          "讲座停了，石桥的风险还在。"
+        ],
+        "why": "stronger 和 storm 指向承受风雨的实体桥梁。",
+        "sense": 0,
+        "scene": [
+          "桥面待检",
+          "论坛已开 · 桥未修",
+          "石桥通行",
+          "讲座取消 · 桥未修"
+        ]
+      },
+      {
+        "name": "Emma",
+        "job": "教师",
+        "say": "The exchange program can build a bridge between our communities.",
+        "actions": ["安排两岛学生交流", "购买建筑石材", "关闭渡船"],
+        "key": 0,
+        "effects": [
+          "交流会已排期，两岛学生可以见面了。",
+          "石料到港了，学生依然没有交流机会。",
+          "渡船停了，学生见面更困难了。"
+        ],
+        "why": "exchange program 提示这里的桥是社区之间的联系。",
+        "sense": 1,
+        "scene": ["交流待安排", "两岛交流会", "石材积压", "渡船停运"]
+      }
+    ],
+    "notice": "写一条英文通知，邀请两岛同学参加交流。",
+    "invention": "共享梦境的穿戴设备",
+    "brief": "两位使用者戴上设备入睡后，可以进入同一场梦。给它取一个英文名，再给初次听说它的人写一句广告语。",
+    "demo": [
+      "DreamBridge",
+      "连接两个人梦境的设备",
+      "Try DreamBridge tonight.",
+      "DreamBridge lets two sleeping users share a dream experience through a wearable device."
+    ],
+    "reads": [
+      "可能是交友软件，让有相同梦想的人相遇。",
+      "tonight 让我想到助眠产品。",
+      "像是某种梦境共享工具，使用方式不清楚。"
+    ],
+    "reads2": [
+      "two sleeping users 说明是两个睡着的人。",
+      "wearable device 让我想到可穿戴设备。",
+      "share a dream experience 明确了共享梦境的功能。"
+    ],
+    "rules": [
+      ["使用者", "users?|people|friends?|partners?|sleepers?|two|couples?"],
+      [
+        "共享功能",
+        "shar(e|es|ing)|connect(s|ing)?|together|joint|same|link(s|ing)?"
+      ],
+      ["梦境", "dream(s|ing)?"],
+      ["设备形态", "devices?|wearable|headsets?|bands?|helmet|mask"]
+    ],
+    "transfer": "Education can help bridge the digital divide.",
+    "answer": "bridge 在这里是动词。education 和 digital divide 提示教育能够缩小人们在使用数字技术方面的差距。",
+    "far": {
+      "word": "window",
+      "sentence": "We have a brief window of opportunity to apply before the fund closes on Friday.",
+      "prompt": "如果同伴以为要去找一扇窗，你会如何解释 window？它和实体窗有什么联系？",
+      "answer": "窗在墙上留出一个开口，人可以通过它接触外面。这里可申请的时间像暂时打开的窗口。brief 和 closes on Friday 限定了机会持续的时间。和 bridge 一样，实体的功能可以用来描述抽象关系。",
+      "example": "We have a narrow window to send the application."
+    }
+  },
+  {
+    "word": "Footprint",
+    "title": "绿色社区与数字生活",
+    "place": "钟楼花径",
+    "forms": ["footprint", "footprints"],
+    "baseline": [
+      "We followed the footprints in the snow.",
+      "Cycling can reduce your carbon footprint."
+    ],
+    "choices": ["温室气体排放影响", "上网记录", "走过留下的脚印"],
+    "keys": [2, 0],
+    "senses": [
+      ["脚印", "n. a mark left by a foot", "footprints in the snow"],
+      ["碳足迹", "n. emissions linked to an activity", "carbon footprint"],
+      ["数字足迹", "n. traces of online activity", "digital footprint"]
+    ],
+    "link": "行动留下的痕迹或影响",
+    "guide": "脚印留在地面，生活方式影响温室气体排放，网上活动留下信息。后两者记录的是不同类型的数据。",
+    "mission": "环保旅游周开幕在即。请帮研究员和网络安全员准备游客服务。",
+    "tasks": [
+      {
+        "name": "Emma",
+        "job": "环境研究员",
+        "say": "We need to reduce the island’s carbon footprint.",
+        "actions": ["清理沙滩脚印", "清除浏览记录", "增加清洁公交"],
+        "key": 2,
+        "effects": [
+          "沙滩干净了，交通排放问题仍未处理。",
+          "浏览记录清了，交通方案却没有改变。",
+          "清洁公交方案已提交，游客多了一种出行选择。"
+        ],
+        "why": "carbon 和 reduce 指向减少排放。这里只记录方案，不估算减排量。",
+        "sense": 1,
+        "scene": ["出行待改善", "沙滩已清理", "浏览记录已清除", "绿色公交方案"]
+      },
+      {
+        "name": "Lucy",
+        "job": "网络安全员",
+        "say": "Visitors should be aware of their digital footprint.",
+        "actions": ["调整公车线路", "展示隐私设置说明", "修建步道"],
+        "key": 1,
+        "effects": [
+          "线路更新了，游客仍不清楚发布照片会留下什么。",
+          "隐私提示牌已挂好，游客可以检查分享权限。",
+          "步道通了，游客仍缺少线上隐私提醒。"
+        ],
+        "why": "digital 指向数字活动痕迹。更改设置也无法抹去所有信息。",
+        "sense": 2,
+        "scene": ["缺少隐私提示", "线路已调整", "隐私提示就位", "步道已通"]
+      }
+    ],
+    "notice": "用英文提醒游客选择绿色出行，发布照片前注意隐私。",
+    "invention": "每天的情绪记录",
+    "brief": "腕带会记录一天里的情绪变化。请给这份记录取一个英文名，让读者知道它记录了什么、由什么产生。",
+    "demo": [
+      "Emotional Footprint",
+      "设备采集的每日情绪变化记录",
+      "Check your emotional footprint.",
+      "Your emotional footprint is the record of mood changes collected by this device."
+    ],
+    "reads": [
+      "像是我给别人留下的情感影响。",
+      "可能是一组有关情绪的数据。",
+      "不知道是谁记录的，也可能是自我反思。"
+    ],
+    "reads2": [
+      "mood changes 指情绪变化。",
+      "this device 说明记录来自设备。",
+      "the record 明确指出这是一份记录。"
+    ],
+    "rules": [
+      ["记录形式", "records?|log(s|ging)?|history|data|chart|tracks?|tracking"],
+      ["情绪", "moods?|emotions?|feelings?"],
+      ["时间或变化", "daily|day|changes?|changing|today|time|every"],
+      ["采集工具", "devices?|sensor|band|wristband|tracker|watch|app|bracelet"]
+    ],
+    "transfer": "The company wants to reduce its environmental footprint.",
+    "answer": "company 和 reduce 提示企业希望降低影响。environmental 指整体环境影响，范围可以包括资源使用、废弃物等，不限于碳排放。",
+    "far": {
+      "word": "trail",
+      "sentence": "Even after she deleted the post, copies and comments left a trail that reporters could follow.",
+      "prompt": "记者能沿着什么追查？解释 trail 怎样从具体事物变成抽象线索。",
+      "answer": "trail 可以指走过后留下的踪迹。copies 和 comments 在帖子删除后依然存在，记者能据此追查。这与脚印和数字足迹的联系相似，活动结束后仍会留下可追踪的证据。",
+      "example": "The receipts left a trail of online purchases."
+    }
+  },
+  {
+    "word": "Cloud",
+    "title": "港口天气与远程备份",
+    "place": "云端港口",
+    "forms": ["cloud", "clouds"],
+    "baseline": [
+      "A dark cloud covered the harbor.",
+      "I backed up the photos to the cloud."
+    ],
+    "choices": ["远程存储空间", "空中的云", "照片的色调"],
+    "keys": [1, 0],
+    "senses": [
+      ["自然云", "n. a mass of droplets or ice", "a dark cloud"],
+      [
+        "云端服务",
+        "n. remote computing resources",
+        "cloud storage · back up to the cloud"
+      ]
+    ],
+    "link": "从看得见的云到远端服务",
+    "guide": "天气中的云由水滴或冰晶构成。技术语境用云指代背后复杂的远程资源，使用者不必看见每台服务器。这是理解用法的联想。",
+    "mission": "港口暴雨将至。船队和档案室都发来与 cloud 有关的消息。",
+    "tasks": [
+      {
+        "name": "Finn",
+        "job": "船员",
+        "say": "Dark clouds are moving toward the harbor.",
+        "actions": ["查看天气并暂停出航", "清除缓存", "升级服务器"],
+        "key": 0,
+        "effects": [
+          "岛上船队已收到天气提醒，暂留港口。",
+          "缓存清了，船队还没收到天气提醒。",
+          "服务器升级无法让船队获知天气变化。"
+        ],
+        "why": "dark 和 moving toward the harbor 描写天上的云。场景仅供学习。",
+        "sense": 0,
+        "scene": ["港口待预警", "船队留港", "缓存已清除", "服务器已升级"]
+      },
+      {
+        "name": "Ada",
+        "job": "工程师",
+        "say": "The files are backed up in the cloud.",
+        "actions": ["携带雨伞", "送去纸质材料", "登录授权账户确认备份"],
+        "key": 2,
+        "effects": [
+          "雨伞挡雨，但看不到备份状态。",
+          "纸张送达了，远程文件状态仍不清楚。",
+          "远程备份已核对，档案室可以取回文件。"
+        ],
+        "why": "files 和 backed up 表明这里的 cloud 指远程存储。",
+        "sense": 1,
+        "scene": ["备份待核对", "送来雨伞", "纸稿送达", "备份已确认"]
+      }
+    ],
+    "notice": "用英文告诉同事照片备份在哪里，以及如何查看。",
+    "invention": "跨设备的回忆收藏室",
+    "brief": "新服务可以在线保存照片、声音和故事，方便你在不同设备上查看或分享。给服务取一个英文名并发布功能简介。",
+    "demo": [
+      "MemoryCloud",
+      "跨设备保存和分享回忆的云服务",
+      "Open your MemoryCloud.",
+      "MemoryCloud stores your photos and voice notes online so you can access them on different devices."
+    ],
+    "reads": [
+      "看起来是存照片的相册。",
+      "可能是帮助记忆的练习应用。",
+      "也许是虚拟体验，没说清楚能做什么。"
+    ],
+    "reads2": [
+      "photos 和 voice notes 是可保存的内容。",
+      "different devices 说明可以跨设备使用。",
+      "stores 和 online 交代了在线保存功能。"
+    ],
+    "rules": [
+      [
+        "保存或分享",
+        "stores?|storing|save[sd]?|saving|share[sd]?|sharing|backup|syncs?|upload(s|ing)?"
+      ],
+      [
+        "内容",
+        "photos?|stories|sounds?|voice|recordings?|pictures?|images?|audio|memories"
+      ],
+      ["在线位置", "online|remote|cloud|internet|web|servers?"],
+      [
+        "跨设备访问",
+        "devices?|screens?|anywhere|phones?|computers?|laptops?|tablets?"
+      ]
+    ],
+    "transfer": "When her laptop broke, she recovered the documents from a cloud backup.",
+    "answer": "电脑损坏后仍能找回文档（recovered the documents），结合 backup 可判断文件副本保存在远端，可以从其他设备恢复。",
+    "far": {
+      "word": "folder",
+      "sentence": "Drag the photos into a shared folder so your team can open them on another device.",
+      "prompt": "这里的 folder 能拿在手里吗？它保留了日常物品的什么功能，又多了什么能力？",
+      "answer": "实体文件夹能集中存放材料，数字文件夹借用了这种组织功能。drag、shared 和 another device 说明这是能跨设备共享的目录。与 cloud 类似，技术借用了熟悉的形象，具体含义仍要看操作语境。",
+      "example": "Please put the scans in our shared folder."
+    }
+  }
+]
