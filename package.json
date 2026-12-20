@@ -1,0 +1,22 @@
+{
+  "name": "word-evolution-island",
+  "private": true,
+  "version": "4.1.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit",
+    "test": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.468.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5",
+    "typescript": "5.8.3",
+    "@types/react": "18.3.23",
+    "@types/react-dom": "18.3.7",
+    "playwright-core": "1.54.1"
+  }
+}

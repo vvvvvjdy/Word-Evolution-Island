@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.pyc
+.env*
+.DS_Store
+*.log
+downloads/
+test-results/
+Bridge-*.json
+Footprint-*.json
+Cloud-*.json
+Bridge-*.csv
+Footprint-*.csv
+Cloud-*.csv
